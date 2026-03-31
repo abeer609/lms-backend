@@ -1,0 +1,13 @@
+.zed
+env/
+.env
+frontend/
+node_modules
+*.mp3
+*.pdf
+*.png
+*.json
+*.dot
+*.pem
+.DS_Store
+__pycache__/
